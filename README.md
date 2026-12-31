@@ -19,7 +19,6 @@ Software engineer with **8+ years of professional experience (since 2018)** buil
 
 I'm also pursuing a **Master's in Information Technology (Data Science)**. My research looks at making Retrieval-Augmented Generation (RAG) pipelines more token-efficient without losing answer quality.
 
-- **Current role:** Programmer at PT Sigma Cipta Caraka (Telkomsigma), since Feb 2019
 - **Research:** RAG, large language models, token optimization, document information extraction
 - **Exploring:** agentic RAG, LangGraph, multi-agent systems
 - **Open to:** freelance projects and collaboration on LLM / RAG work
@@ -51,7 +50,7 @@ Classifies YouTube comments as positive, neutral or negative with a pretrained I
 
 ## Experience
 
-- **Programmer**, PT Sigma Cipta Caraka (Telkomsigma) · Feb 2019 – present
+- **Programmer**, PT Sigma Cipta Caraka (Telkomsigma) · Feb 2019 – Dec 2026
 - **Full-Stack Developer**, Patala Stock · Feb 2024 – Jul 2024
 - **Full-Stack Programmer**, AW Bali Web Design and Development · Oct 2018 – Jan 2019
 - **Full-Stack Programmer**, AyoAntre.com · Mar 2018 – Sep 2018
