@@ -29,14 +29,6 @@ I'm also pursuing a **Master's in Information Technology (Data Science)**. My re
 Ingestion and embedding pipeline for question answering over Indonesia Stock Exchange (IDX) Public Expose slide decks. Downloads the PDFs, converts each slide to text with a vision-language model, and stores per-slide embeddings in PostgreSQL for retrieval.<br/>
 <sub>Python · Docling · Ollama · PostgreSQL + pgvector · SQLAlchemy · Alembic · Chainlit</sub>
 
-**[voice-changer](https://github.com/gungsatya/voice-changer)**<br/>
-Balinese-dialect voice cloning and text-to-speech studio. Enrolls native-speaker voice profiles, synthesizes new speech in that voice, and maintains a dataset manifest for LoRA fine-tuning.<br/>
-<sub>Python · VoxCPM2 · PyTorch · Gradio</sub>
-
-**[sentimen-analysis-youtube](https://github.com/gungsatya/sentimen-analysis-youtube)**<br/>
-Classifies YouTube comments as positive, neutral or negative with a pretrained IndoBERT model, with emoji-aware text preprocessing and charted results.<br/>
-<sub>Python · Hugging Face Transformers · IndoBERT · Gradio · pandas</sub>
-
 ## Tech Stack
 
 | Area | Technologies |
