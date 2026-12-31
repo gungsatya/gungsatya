@@ -21,7 +21,7 @@ I'm also pursuing a **Master's in Information Technology (Data Science)**. My re
 
 - **Research:** RAG, large language models, token optimization, document information extraction
 - **Exploring:** agentic RAG, LangGraph, multi-agent systems
-- **Open to:** freelance projects and collaboration on LLM / RAG work
+- **Open to:** all opportunities, including remote software engineering roles, freelance projects, and collaboration on LLM / RAG work
 
 ## Featured Projects
 
